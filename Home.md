@@ -1,19 +1,19 @@
-AWS Cloud 
-Azure Cloud 
-Google Cloud
-APIgee
-Julia 
-CI
-CD
-Spring REST
-Docker
-* Node
-Go
-beego framework
-React
-Angular
-Mongo
-Python
+* ### AWS Cloud 
+* ### Azure Cloud 
+* ### Google Cloud
+* ### APIgee
+* ### Julia 
+* ### CI
+* ### CD
+* ### Spring REST
+* ### Docker
+* ### * Node
+* ### Go
+* ### beego framework
+* ### React
+* ### Angular
+* ### Mongo
+* ### Python
 
 
 S/W
