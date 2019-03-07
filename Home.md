@@ -5,6 +5,7 @@
 * ### APIgee
 * ### Julia 
 * ### CI
+* ### Graph QL - https://www.howtographql.com/
 * ### CD
 * ### Spring REST
 * ### Docker
