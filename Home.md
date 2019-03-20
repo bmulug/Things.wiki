@@ -5,16 +5,18 @@
 * ### APIgee
 * ### Julia 
 * ### CI
-* ### Graph QL - https://www.howtographql.com/
+* ### Graph QL - https://www.howtographql.com/ - GatsbyJS
 * ### CD
 * ### Spring REST
 * ### Docker
 * ### Go
 * ### beego framework
-* ### React
+* ### React - Building Applications with React and Redux
 * ### Angular
 * ### Mongo
-* ### Python
+* ### Python : Building a REST API Using Python and Flask
+* ### Java: BDD Fundamentals
+* ### Google Cloud Functions: Getting Started
 
 
 S/W
