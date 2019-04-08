@@ -4,6 +4,7 @@
 * ### Google Cloud
 * ### APIgee
 * ### Julia 
+* ### KAFKA - https://www.tutorialspoint.com/apache_kafka/apache_kafka_introduction.htm
 * ### CI
 * ### Graph QL - https://www.howtographql.com/ - GatsbyJS
 * ### CD
