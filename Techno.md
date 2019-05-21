@@ -13,8 +13,7 @@
 * ### Mongo
 * ### Python : Building a REST API Using Python and Flask
 * ### Java: BDD Fundamentals
-
-
+* ### https://www.codit.eu/blog/logic-apps-is-not-a-fit-for-enterprise-integration/
 
 S/W
 ### 1. Visual studio Code 
