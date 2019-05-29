@@ -3,6 +3,7 @@
 * ### KAFKA - https://www.tutorialspoint.com/apache_kafka/apache_kafka_introduction.htm
 * ### CI
 * ### Graph QL - https://www.howtographql.com/ - GatsbyJS
+* ### Graph QL -https://medium.com/better-programming/graphql-and-the-end-of-shared-client-side-model-objects-fefc73f1b508
 * ### CD
 * ### Spring REST
 * ### Docker
