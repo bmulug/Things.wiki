@@ -1,1 +1,1 @@
-Welcome to the Things wiki!
+https://www.codit.eu/blog/logic-apps-is-not-a-fit-for-enterprise-integration/
